@@ -1,0 +1,16 @@
+dataset,site,rarity,n,n_pos,n_neg,prevalence,eligible,reason
+thyroid,SVHC,natural,386,9,377,0.0233,True,
+thyroid,SVHC,10%,386,9,377,0.0233,False,rarity level >= site's natural share
+thyroid,SVHC,2%,386,9,377,0.0233,True,
+thyroid,other,natural,2201,33,2168,0.015,True,
+thyroid,other,10%,2201,33,2168,0.015,False,rarity level >= site's natural share
+thyroid,other,2%,2201,33,2168,0.015,False,rarity level >= site's natural share
+thyroid,SVI,natural,1034,186,848,0.1799,True,
+thyroid,SVI,10%,1034,186,848,0.1799,True,
+thyroid,SVI,2%,1034,186,848,0.1799,True,
+thyroid,STMW,natural,112,0,112,0.0,False,fewer than 5 cases in a class
+thyroid,STMW,10%,112,0,112,0.0,False,fewer than 5 cases in a class
+thyroid,STMW,2%,112,0,112,0.0,False,fewer than 5 cases in a class
+thyroid,SVHD,natural,39,3,36,0.0769,False,fewer than 5 cases in a class
+thyroid,SVHD,10%,39,3,36,0.0769,False,fewer than 5 cases in a class
+thyroid,SVHD,2%,39,3,36,0.0769,False,fewer than 5 cases in a class

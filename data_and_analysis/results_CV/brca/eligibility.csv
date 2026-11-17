@@ -1,0 +1,19 @@
+dataset,site,rarity,n,n_pos,n_neg,prevalence,eligible,reason
+brca,USA Northeast,natural,192,21,171,0.1094,True,
+brca,USA Northeast,10%,192,21,171,0.1094,True,
+brca,USA Northeast,2%,192,21,171,0.1094,True,
+brca,USA South,natural,93,14,79,0.1505,True,
+brca,USA South,10%,93,14,79,0.1505,True,
+brca,USA South,2%,93,14,79,0.1505,True,
+brca,USA West,natural,84,15,69,0.1786,True,
+brca,USA West,10%,84,15,69,0.1786,True,
+brca,USA West,2%,84,15,69,0.1786,True,
+brca,USA Midwest,natural,104,10,94,0.0962,True,
+brca,USA Midwest,10%,104,10,94,0.0962,False,rarity level >= site's natural share
+brca,USA Midwest,2%,104,10,94,0.0962,True,
+brca,Europe,natural,28,7,21,0.25,False,excluded_from_CV (partner only)
+brca,Europe,10%,28,7,21,0.25,False,excluded_from_CV (partner only)
+brca,Europe,2%,28,7,21,0.25,False,excluded_from_CV (partner only)
+brca,Canada,natural,4,2,2,0.5,False,excluded_from_CV (partner only)
+brca,Canada,10%,4,2,2,0.5,False,excluded_from_CV (partner only)
+brca,Canada,2%,4,2,2,0.5,False,excluded_from_CV (partner only)

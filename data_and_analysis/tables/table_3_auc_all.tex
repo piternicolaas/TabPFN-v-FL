@@ -1,0 +1,56 @@
+\centering\footnotesize\setlength{\tabcolsep}{6pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Dataset & Site & LR & LR-Fed & XGB & XGB-Fed & TabPFN \\
+\midrule
+\multicolumn{7}{c}{\textbf{Rarity: natural}} \\
+\midrule
+\multirow{4}{*}{BRCA}
+ & USA Midwest & \shortstack[r]{0.604\\{\tiny $\pm$0.172}} & \shortstack[r]{\textbf{0.738}\\{\tiny $\pm$0.148}} & \shortstack[r]{0.424\\{\tiny $\pm$0.185}} & \shortstack[r]{0.544\\{\tiny $\pm$0.195}} & \shortstack[r]{0.512\\{\tiny $\pm$0.141}} \\
+ & USA Northeast & \shortstack[r]{0.700\\{\tiny $\pm$0.126}} & \shortstack[r]{0.710\\{\tiny $\pm$0.123}} & \shortstack[r]{0.651\\{\tiny $\pm$0.102}} & \shortstack[r]{0.690\\{\tiny $\pm$0.125}} & \shortstack[r]{\textbf{0.761}\\{\tiny $\pm$0.079}} \\
+ & USA South & \shortstack[r]{0.739\\{\tiny $\pm$0.139}} & \shortstack[r]{\textbf{0.782}\\{\tiny $\pm$0.180}} & \shortstack[r]{0.732\\{\tiny $\pm$0.161}} & \shortstack[r]{0.712\\{\tiny $\pm$0.163}} & \shortstack[r]{0.769\\{\tiny $\pm$0.142}} \\
+ & USA West & \shortstack[r]{0.686\\{\tiny $\pm$0.176}} & \shortstack[r]{\textbf{0.744}\\{\tiny $\pm$0.164}} & \shortstack[r]{0.508\\{\tiny $\pm$0.195}} & \shortstack[r]{0.682\\{\tiny $\pm$0.150}} & \shortstack[r]{0.605\\{\tiny $\pm$0.189}} \\
+\cmidrule(l){1-7}
+\multirow{3}{*}{Heart}
+ & Cleveland & \shortstack[r]{\textbf{0.878}\\{\tiny $\pm$0.041}} & \shortstack[r]{0.877\\{\tiny $\pm$0.042}} & \shortstack[r]{0.830\\{\tiny $\pm$0.043}} & \shortstack[r]{0.830\\{\tiny $\pm$0.048}} & \shortstack[r]{0.876\\{\tiny $\pm$0.043}} \\
+ & Hungary & \shortstack[r]{\textbf{0.895}\\{\tiny $\pm$0.034}} & \shortstack[r]{0.885\\{\tiny $\pm$0.039}} & \shortstack[r]{0.836\\{\tiny $\pm$0.036}} & \shortstack[r]{0.843\\{\tiny $\pm$0.046}} & \shortstack[r]{0.891\\{\tiny $\pm$0.035}} \\
+ & VA Long Beach & \shortstack[r]{0.637\\{\tiny $\pm$0.113}} & \shortstack[r]{\textbf{0.727}\\{\tiny $\pm$0.126}} & \shortstack[r]{0.552\\{\tiny $\pm$0.134}} & \shortstack[r]{0.659\\{\tiny $\pm$0.151}} & \shortstack[r]{0.694\\{\tiny $\pm$0.116}} \\
+\cmidrule(l){1-7}
+\multirow{3}{*}{Thyroid}
+ & SVHC & \shortstack[r]{0.996\\{\tiny $\pm$0.008}} & \shortstack[r]{0.995\\{\tiny $\pm$0.009}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.000}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.000}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.000}} \\
+ & SVI & \shortstack[r]{0.932\\{\tiny $\pm$0.026}} & \shortstack[r]{0.912\\{\tiny $\pm$0.025}} & \shortstack[r]{0.995\\{\tiny $\pm$0.005}} & \shortstack[r]{0.994\\{\tiny $\pm$0.008}} & \shortstack[r]{\textbf{0.998}\\{\tiny $\pm$0.002}} \\
+ & other & \shortstack[r]{0.916\\{\tiny $\pm$0.056}} & \shortstack[r]{0.926\\{\tiny $\pm$0.047}} & \shortstack[r]{0.973\\{\tiny $\pm$0.039}} & \shortstack[r]{\textbf{0.992}\\{\tiny $\pm$0.007}} & \shortstack[r]{0.990\\{\tiny $\pm$0.013}} \\
+\midrule
+\multicolumn{7}{c}{\textbf{Rarity: 10\%}} \\
+\midrule
+\multirow{3}{*}{BRCA}
+ & USA Northeast & \shortstack[r]{0.688\\{\tiny $\pm$0.130}} & \shortstack[r]{0.700\\{\tiny $\pm$0.124}} & \shortstack[r]{0.633\\{\tiny $\pm$0.114}} & \shortstack[r]{0.669\\{\tiny $\pm$0.141}} & \shortstack[r]{\textbf{0.762}\\{\tiny $\pm$0.079}} \\
+ & USA South & \shortstack[r]{0.740\\{\tiny $\pm$0.162}} & \shortstack[r]{\textbf{0.786}\\{\tiny $\pm$0.175}} & \shortstack[r]{0.666\\{\tiny $\pm$0.179}} & \shortstack[r]{0.679\\{\tiny $\pm$0.194}} & \shortstack[r]{0.733\\{\tiny $\pm$0.167}} \\
+ & USA West & \shortstack[r]{0.648\\{\tiny $\pm$0.171}} & \shortstack[r]{\textbf{0.730}\\{\tiny $\pm$0.169}} & \shortstack[r]{0.538\\{\tiny $\pm$0.184}} & \shortstack[r]{0.639\\{\tiny $\pm$0.199}} & \shortstack[r]{0.599\\{\tiny $\pm$0.168}} \\
+\cmidrule(l){1-7}
+\multirow{3}{*}{Heart}
+ & Cleveland & \shortstack[r]{0.862\\{\tiny $\pm$0.044}} & \shortstack[r]{\textbf{0.863}\\{\tiny $\pm$0.048}} & \shortstack[r]{0.796\\{\tiny $\pm$0.062}} & \shortstack[r]{0.793\\{\tiny $\pm$0.057}} & \shortstack[r]{0.851\\{\tiny $\pm$0.045}} \\
+ & Hungary & \shortstack[r]{\textbf{0.885}\\{\tiny $\pm$0.033}} & \shortstack[r]{0.878\\{\tiny $\pm$0.041}} & \shortstack[r]{0.826\\{\tiny $\pm$0.052}} & \shortstack[r]{0.828\\{\tiny $\pm$0.056}} & \shortstack[r]{\textbf{0.885}\\{\tiny $\pm$0.037}} \\
+ & VA Long Beach & \shortstack[r]{0.609\\{\tiny $\pm$0.161}} & \shortstack[r]{\textbf{0.707}\\{\tiny $\pm$0.130}} & \shortstack[r]{0.521\\{\tiny $\pm$0.154}} & \shortstack[r]{0.627\\{\tiny $\pm$0.139}} & \shortstack[r]{0.588\\{\tiny $\pm$0.157}} \\
+\cmidrule(l){1-7}
+\multirow{1}{*}{Thyroid}
+ & SVI & \shortstack[r]{0.928\\{\tiny $\pm$0.027}} & \shortstack[r]{0.907\\{\tiny $\pm$0.026}} & \shortstack[r]{0.989\\{\tiny $\pm$0.011}} & \shortstack[r]{0.992\\{\tiny $\pm$0.008}} & \shortstack[r]{\textbf{0.997}\\{\tiny $\pm$0.003}} \\
+\midrule
+\multicolumn{7}{c}{\textbf{Rarity: 2\%}} \\
+\midrule
+\multirow{4}{*}{BRCA}
+ & USA Midwest & \shortstack[r]{0.587\\{\tiny $\pm$0.199}} & \shortstack[r]{\textbf{0.619}\\{\tiny $\pm$0.184}} & \shortstack[r]{0.494\\{\tiny $\pm$0.225}} & \shortstack[r]{0.556\\{\tiny $\pm$0.208}} & \shortstack[r]{0.442\\{\tiny $\pm$0.182}} \\
+ & USA Northeast & \shortstack[r]{0.598\\{\tiny $\pm$0.148}} & \shortstack[r]{0.602\\{\tiny $\pm$0.160}} & \shortstack[r]{0.610\\{\tiny $\pm$0.160}} & \shortstack[r]{0.614\\{\tiny $\pm$0.165}} & \shortstack[r]{\textbf{0.742}\\{\tiny $\pm$0.112}} \\
+ & USA South & \shortstack[r]{0.633\\{\tiny $\pm$0.216}} & \shortstack[r]{0.653\\{\tiny $\pm$0.170}} & \shortstack[r]{0.476\\{\tiny $\pm$0.184}} & \shortstack[r]{0.596\\{\tiny $\pm$0.219}} & \shortstack[r]{\textbf{0.657}\\{\tiny $\pm$0.185}} \\
+ & USA West & \shortstack[r]{0.595\\{\tiny $\pm$0.192}} & \shortstack[r]{\textbf{0.691}\\{\tiny $\pm$0.166}} & \shortstack[r]{0.537\\{\tiny $\pm$0.199}} & \shortstack[r]{0.600\\{\tiny $\pm$0.166}} & \shortstack[r]{0.592\\{\tiny $\pm$0.192}} \\
+\cmidrule(l){1-7}
+\multirow{3}{*}{Heart}
+ & Cleveland & \shortstack[r]{0.813\\{\tiny $\pm$0.063}} & \shortstack[r]{\textbf{0.825}\\{\tiny $\pm$0.055}} & \shortstack[r]{0.765\\{\tiny $\pm$0.082}} & \shortstack[r]{0.744\\{\tiny $\pm$0.061}} & \shortstack[r]{0.809\\{\tiny $\pm$0.061}} \\
+ & Hungary & \shortstack[r]{0.839\\{\tiny $\pm$0.067}} & \shortstack[r]{0.841\\{\tiny $\pm$0.071}} & \shortstack[r]{0.779\\{\tiny $\pm$0.080}} & \shortstack[r]{0.776\\{\tiny $\pm$0.081}} & \shortstack[r]{\textbf{0.851}\\{\tiny $\pm$0.058}} \\
+ & VA Long Beach & \shortstack[r]{0.580\\{\tiny $\pm$0.153}} & \shortstack[r]{\textbf{0.687}\\{\tiny $\pm$0.136}} & \shortstack[r]{0.497\\{\tiny $\pm$0.137}} & \shortstack[r]{0.580\\{\tiny $\pm$0.135}} & \shortstack[r]{0.544\\{\tiny $\pm$0.117}} \\
+\cmidrule(l){1-7}
+\multirow{2}{*}{Thyroid}
+ & SVHC & \shortstack[r]{0.995\\{\tiny $\pm$0.010}} & \shortstack[r]{0.989\\{\tiny $\pm$0.015}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.000}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.001}} & \shortstack[r]{\textbf{1.000}\\{\tiny $\pm$0.000}} \\
+ & SVI & \shortstack[r]{0.909\\{\tiny $\pm$0.032}} & \shortstack[r]{0.894\\{\tiny $\pm$0.026}} & \shortstack[r]{0.952\\{\tiny $\pm$0.036}} & \shortstack[r]{0.985\\{\tiny $\pm$0.009}} & \shortstack[r]{\textbf{0.989}\\{\tiny $\pm$0.008}} \\
+\bottomrule
+\end{tabular}

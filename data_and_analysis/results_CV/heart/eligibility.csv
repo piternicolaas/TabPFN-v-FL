@@ -1,0 +1,13 @@
+dataset,site,rarity,n,n_pos,n_neg,prevalence,eligible,reason
+heart,Cleveland,natural,303,139,164,0.4587,True,
+heart,Cleveland,10%,303,139,164,0.4587,True,
+heart,Cleveland,2%,303,139,164,0.4587,True,
+heart,Hungary,natural,261,98,163,0.3755,True,
+heart,Hungary,10%,261,98,163,0.3755,True,
+heart,Hungary,2%,261,98,163,0.3755,True,
+heart,Switzerland,natural,46,45,1,0.9783,False,fewer than 5 cases in a class
+heart,Switzerland,10%,46,45,1,0.9783,False,fewer than 5 cases in a class
+heart,Switzerland,2%,46,45,1,0.9783,False,fewer than 5 cases in a class
+heart,VA Long Beach,natural,130,101,29,0.7769,True,
+heart,VA Long Beach,10%,130,101,29,0.7769,True,
+heart,VA Long Beach,2%,130,101,29,0.7769,True,

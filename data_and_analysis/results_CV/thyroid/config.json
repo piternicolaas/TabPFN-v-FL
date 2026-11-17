@@ -1,0 +1,56 @@
+{
+  "DATASETS": [
+    "thyroid",
+    "heart",
+    "brca",
+    "pima"
+  ],
+  "N_SPLITS": 5,
+  "N_REPEATS": 10,
+  "RARITY_LEVELS": [
+    null,
+    0.1,
+    0.02
+  ],
+  "SEED": 0,
+  "OUT_ROOT": "results_CV",
+  "SKIP_EXISTING": false,
+  "REQUIRE_CUDA": true,
+  "XGB_ON_GPU": false,
+  "USE_TABPFN": true,
+  "EXCLUDED_FOCAL": {
+    "brca": [
+      "Europe",
+      "Canada"
+    ]
+  },
+  "BRCA_HORIZON_DAYS": 1095.75,
+  "PIMA_N_SITES": 4,
+  "PIMA_ALPHA": 1.0,
+  "CAT_MIN_LEVELS": 3,
+  "CAT_MAX_LEVELS": 10,
+  "ONEHOT_DROP_FIRST": true,
+  "LR_C": 0.05,
+  "LR_BALANCED": true,
+  "LR_MAX_ITER": 5000,
+  "LR_ROUNDS": 50,
+  "LR_EPOCHS": 5,
+  "LR_BATCH": 32,
+  "LR_ETA": 0.05,
+  "XGB_ROUNDS": 100,
+  "XGB_PARAMS": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "min_child_weight": 1,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "max_bin": 256,
+    "base_score": 0.5
+  },
+  "FED_XGB_TIMEOUT": 600
+}

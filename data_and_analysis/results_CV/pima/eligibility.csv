@@ -1,0 +1,121 @@
+dataset,site,rarity,n,n_pos,n_neg,prevalence,eligible,reason,repeat
+pima,site0,natural,237,40,197,0.1688,True,,0
+pima,site0,10%,237,40,197,0.1688,True,,0
+pima,site0,2%,237,40,197,0.1688,True,,0
+pima,site1,natural,417,121,296,0.2902,True,,0
+pima,site1,10%,417,121,296,0.2902,True,,0
+pima,site1,2%,417,121,296,0.2902,True,,0
+pima,site2,natural,56,50,6,0.8929,True,,0
+pima,site2,10%,56,50,6,0.8929,True,,0
+pima,site2,2%,56,50,6,0.8929,True,,0
+pima,site3,natural,58,57,1,0.9828,False,fewer than 5 cases in a class,0
+pima,site3,10%,58,57,1,0.9828,False,fewer than 5 cases in a class,0
+pima,site3,2%,58,57,1,0.9828,False,fewer than 5 cases in a class,0
+pima,site0,natural,85,10,75,0.1176,True,,1
+pima,site0,10%,85,10,75,0.1176,True,,1
+pima,site0,2%,85,10,75,0.1176,True,,1
+pima,site1,natural,184,163,21,0.8859,True,,1
+pima,site1,10%,184,163,21,0.8859,True,,1
+pima,site1,2%,184,163,21,0.8859,True,,1
+pima,site2,natural,423,45,378,0.1064,True,,1
+pima,site2,10%,423,45,378,0.1064,True,,1
+pima,site2,2%,423,45,378,0.1064,True,,1
+pima,site3,natural,76,50,26,0.6579,True,,1
+pima,site3,10%,76,50,26,0.6579,True,,1
+pima,site3,2%,76,50,26,0.6579,True,,1
+pima,site0,natural,150,109,41,0.7267,True,,2
+pima,site0,10%,150,109,41,0.7267,True,,2
+pima,site0,2%,150,109,41,0.7267,True,,2
+pima,site1,natural,190,120,70,0.6316,True,,2
+pima,site1,10%,190,120,70,0.6316,True,,2
+pima,site1,2%,190,120,70,0.6316,True,,2
+pima,site2,natural,186,23,163,0.1237,True,,2
+pima,site2,10%,186,23,163,0.1237,True,,2
+pima,site2,2%,186,23,163,0.1237,True,,2
+pima,site3,natural,242,16,226,0.0661,True,,2
+pima,site3,10%,242,16,226,0.0661,False,rarity level >= site's natural share,2
+pima,site3,2%,242,16,226,0.0661,True,,2
+pima,site0,natural,93,80,13,0.8602,True,,3
+pima,site0,10%,93,80,13,0.8602,True,,3
+pima,site0,2%,93,80,13,0.8602,True,,3
+pima,site1,natural,108,61,47,0.5648,True,,3
+pima,site1,10%,108,61,47,0.5648,True,,3
+pima,site1,2%,108,61,47,0.5648,True,,3
+pima,site2,natural,273,102,171,0.3736,True,,3
+pima,site2,10%,273,102,171,0.3736,True,,3
+pima,site2,2%,273,102,171,0.3736,True,,3
+pima,site3,natural,294,25,269,0.085,True,,3
+pima,site3,10%,294,25,269,0.085,False,rarity level >= site's natural share,3
+pima,site3,2%,294,25,269,0.085,True,,3
+pima,site0,natural,314,65,249,0.207,True,,4
+pima,site0,10%,314,65,249,0.207,True,,4
+pima,site0,2%,314,65,249,0.207,True,,4
+pima,site1,natural,83,55,28,0.6627,True,,4
+pima,site1,10%,83,55,28,0.6627,True,,4
+pima,site1,2%,83,55,28,0.6627,True,,4
+pima,site2,natural,255,42,213,0.1647,True,,4
+pima,site2,10%,255,42,213,0.1647,True,,4
+pima,site2,2%,255,42,213,0.1647,True,,4
+pima,site3,natural,116,106,10,0.9138,True,,4
+pima,site3,10%,116,106,10,0.9138,True,,4
+pima,site3,2%,116,106,10,0.9138,True,,4
+pima,site0,natural,223,6,217,0.0269,True,,5
+pima,site0,10%,223,6,217,0.0269,False,rarity level >= site's natural share,5
+pima,site0,2%,223,6,217,0.0269,True,,5
+pima,site1,natural,177,95,82,0.5367,True,,5
+pima,site1,10%,177,95,82,0.5367,True,,5
+pima,site1,2%,177,95,82,0.5367,True,,5
+pima,site2,natural,284,141,143,0.4965,True,,5
+pima,site2,10%,284,141,143,0.4965,True,,5
+pima,site2,2%,284,141,143,0.4965,True,,5
+pima,site3,natural,84,26,58,0.3095,True,,5
+pima,site3,10%,84,26,58,0.3095,True,,5
+pima,site3,2%,84,26,58,0.3095,True,,5
+pima,site0,natural,227,56,171,0.2467,True,,6
+pima,site0,10%,227,56,171,0.2467,True,,6
+pima,site0,2%,227,56,171,0.2467,True,,6
+pima,site1,natural,153,107,46,0.6993,True,,6
+pima,site1,10%,153,107,46,0.6993,True,,6
+pima,site1,2%,153,107,46,0.6993,True,,6
+pima,site2,natural,234,85,149,0.3632,True,,6
+pima,site2,10%,234,85,149,0.3632,True,,6
+pima,site2,2%,234,85,149,0.3632,True,,6
+pima,site3,natural,154,20,134,0.1299,True,,6
+pima,site3,10%,154,20,134,0.1299,True,,6
+pima,site3,2%,154,20,134,0.1299,True,,6
+pima,site0,natural,118,8,110,0.0678,True,,7
+pima,site0,10%,118,8,110,0.0678,False,rarity level >= site's natural share,7
+pima,site0,2%,118,8,110,0.0678,True,,7
+pima,site1,natural,303,142,161,0.4686,True,,7
+pima,site1,10%,303,142,161,0.4686,True,,7
+pima,site1,2%,303,142,161,0.4686,True,,7
+pima,site2,natural,88,0,88,0.0,False,fewer than 5 cases in a class,7
+pima,site2,10%,88,0,88,0.0,False,fewer than 5 cases in a class,7
+pima,site2,2%,88,0,88,0.0,False,fewer than 5 cases in a class,7
+pima,site3,natural,259,118,141,0.4556,True,,7
+pima,site3,10%,259,118,141,0.4556,True,,7
+pima,site3,2%,259,118,141,0.4556,True,,7
+pima,site0,natural,141,94,47,0.6667,True,,8
+pima,site0,10%,141,94,47,0.6667,True,,8
+pima,site0,2%,141,94,47,0.6667,True,,8
+pima,site1,natural,164,35,129,0.2134,True,,8
+pima,site1,10%,164,35,129,0.2134,True,,8
+pima,site1,2%,164,35,129,0.2134,True,,8
+pima,site2,natural,175,130,45,0.7429,True,,8
+pima,site2,10%,175,130,45,0.7429,True,,8
+pima,site2,2%,175,130,45,0.7429,True,,8
+pima,site3,natural,288,9,279,0.0312,True,,8
+pima,site3,10%,288,9,279,0.0312,False,rarity level >= site's natural share,8
+pima,site3,2%,288,9,279,0.0312,True,,8
+pima,site0,natural,343,56,287,0.1633,True,,9
+pima,site0,10%,343,56,287,0.1633,True,,9
+pima,site0,2%,343,56,287,0.1633,True,,9
+pima,site1,natural,135,92,43,0.6815,True,,9
+pima,site1,10%,135,92,43,0.6815,True,,9
+pima,site1,2%,135,92,43,0.6815,True,,9
+pima,site2,natural,139,57,82,0.4101,True,,9
+pima,site2,10%,139,57,82,0.4101,True,,9
+pima,site2,2%,139,57,82,0.4101,True,,9
+pima,site3,natural,151,63,88,0.4172,True,,9
+pima,site3,10%,151,63,88,0.4172,True,,9
+pima,site3,2%,151,63,88,0.4172,True,,9
