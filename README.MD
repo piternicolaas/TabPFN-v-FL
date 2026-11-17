@@ -34,6 +34,10 @@ python run_cv.py 2
 
 Output is stored in `results_CV/<dataset_name>/predictions`
 
+## Data Analysis
+
+Analysis of predictions goes through `data_and_analysis/analysis.py`. This file generates the Latex tables for the manuscript and other results described in the text.
+
 ## Repository Structure
 
 | File          | Description                                                        |
